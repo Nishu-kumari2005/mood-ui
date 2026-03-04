@@ -1,0 +1,18 @@
+.music-section {
+  margin-top: 25px;
+}
+
+.song-card {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  /* backdrop-filter: blur(8px); */
+  /* -webkit-backdrop-filter: blur(8px); */
+  transition: 0.3s ease;
+}
+
+.song-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.25);
+}
